@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Env
+.env
+*.env
+
+# ChromaDB persisted data
+backend/data/chroma_db/
+
+# Eval results (keep .gitkeep, ignore actual results)
+backend/evals/results/*.json
+backend/evals/results/*.csv
+
+# Node / React
+frontend/node_modules/
+frontend/build/
+.DS_Store
